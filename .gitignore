@@ -1,0 +1,9 @@
+.venv/
+DM_env/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+data/pdfs/*.pdf
+data/index/*
+.pytest_cache/
