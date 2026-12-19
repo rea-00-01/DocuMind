@@ -1,4 +1,4 @@
-# DocuMind V1
+# DocuMind V2
 
 Local, document-grounded question answering over text-based PDFs. V1 extracts each page with PyMuPDF, conservatively cleans text, chunks within page boundaries, embeds with BAAI/bge-small-en-v1.5, retrieves with exact FAISS inner-product search, and asks a local Ollama model to answer from retrieved excerpts with page citations.
 
